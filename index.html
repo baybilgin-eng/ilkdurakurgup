@@ -105,9 +105,10 @@
   .manzara img{display:block;width:100%;height:clamp(240px,40vw,520px);object-fit:cover;object-position:center 64%}
   .manzara figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 0 18px;color:#fff;font-weight:600;
     background:linear-gradient(180deg,rgba(0,0,0,0),rgba(30,20,12,.55))}
-  .neden{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+  .neden{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+  .neden-gorsel{display:block;width:100%;max-width:500px;height:auto;margin:0 auto}
   .neden blockquote{
-    margin:0;font-size:clamp(1.5rem,3vw,2rem);font-weight:800;line-height:1.25;
+    margin:0 0 28px;font-size:clamp(1.5rem,3vw,2rem);font-weight:800;line-height:1.25;
     border-left:8px solid var(--serit);padding-left:24px;
   }
   .neden p{margin:0 0 16px}
@@ -134,19 +135,13 @@
   .bilgi-kunye dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 20px}
   .bilgi-kunye dt{font-weight:800}
   .bilgi-kunye dd{margin:0;color:var(--soluk)}
-  .akis{list-style:none;margin:0;padding:0;counter-reset:a}
-  .akis li{counter-increment:a;display:grid;grid-template-columns:3rem 1fr;gap:8px;padding:16px 0;border-bottom:1px solid var(--cizgi)}
+  .akis{list-style:none;margin:0;padding:0}
+  .akis li{display:grid;grid-template-columns:7.6rem 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--cizgi)}
   .akis li:first-child{padding-top:0}
-  .akis li::before{content:counter(a);font-weight:900;color:var(--kahve);font-size:1.3rem;line-height:1.4}
+  .akis .saat{font-weight:800;color:var(--kahve);font-size:1.15rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .akis .ara .saat,.akis .ara strong{font-weight:600;color:var(--soluk)}
   .akis strong{display:block;font-size:1.15rem}
   .akis span{color:var(--soluk);font-size:1rem}
-
-  /* Konuklar */
-  .konuk{background:var(--kahve);color:var(--beyaz)}
-  .konuk .kap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
-  .konuk h2{margin-bottom:10px}
-  .konuk p{margin:0;opacity:.9;max-width:38em}
-  .silik-levha{border:4px dashed rgba(255,255,255,.6);border-radius:12px;padding:22px 28px;font-weight:800;font-size:1.3rem;text-align:center;min-width:220px}
 
   /* Katılım */
   .katilim-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
@@ -194,6 +189,7 @@
     .hero{padding-top:36px}
     .hero .kap,.neden,.akis-grid,.ortak-liste{grid-template-columns:1fr;gap:36px}
     .hero-yazi{padding-bottom:0;order:-1}
+    .neden-gorsel{max-width:360px}
     .levha-ic{padding:20px 18px;grid-template-columns:1fr}
     .piktogram{grid-row:auto;width:64px;height:64px}
     .duraklar{grid-template-columns:1fr;gap:28px}
@@ -201,7 +197,6 @@
     .durak{padding-left:84px;padding-right:0}
     .durak .no{position:absolute;left:0;top:0}
     .katilim-grid{grid-template-columns:1fr}
-    .konuk .kap{grid-template-columns:1fr}
     section{padding:60px 0}
   }
   @media (max-width:480px){
@@ -280,11 +275,11 @@
 
 <section aria-labelledby="neden-baslik">
   <div class="kap neden">
+    <img class="neden-gorsel" src="gorseller/ilk-durak-urgup.webp" width="1078" height="1359" loading="lazy"
+         alt="Ürgüp’ün peribacası, kubbeli taş yapıları, freskli kaya kilisesi ve yer altı tünelini tek bir kaya üzerinde toplayan, kırmızı konum iğneli illüstrasyon">
     <div>
       <h2 id="neden-baslik">Neden bir çalıştay?</h2>
       <blockquote>Ürgüp’ün geleceği için ortak akıl masası kuruyoruz.</blockquote>
-    </div>
-    <div>
       <p>Ürgüp, Kapadokya’ya gelen yolcunun ilk durağı olmuş bir kent. Bugün bölgedeki rekabet değişti, ziyaretçinin beklentisi değişti. Doluluk oranları ve ziyaretçi başına harcama, kentin geleceği için artık en önemli göstergeler.</p>
       <p>Bu çalıştay; yerel yönetimleri, kamu kurumlarını, sektörü ve kent halkını aynı masaya oturtuyor. Amaç güçlü ve zayıf yanlarımızı, fırsatları ve tehditleri birlikte ortaya koymak ve bunlardan somut stratejiler çıkarmak.</p>
       <p>Çıkan sonuçlar bir raporla kamuoyuyla paylaşılacak ve bundan sonraki adımların başlangıç belgesi olacak.</p>
@@ -295,12 +290,12 @@
 <section class="guzergah" id="surec" aria-labelledby="surec-baslik">
   <div class="kap">
     <h2 id="surec-baslik">Güzergâh</h2>
-    <p class="giris">Süreç dört duraktan oluşuyor. Şu an ilk duraktayız: anket açık.</p>
+    <p class="giris">Süreç dört duraktan oluşuyor. Şu an ilk duraktayız: anket 12 Ocak 2027’ye kadar açık.</p>
     <ol class="duraklar">
       <li class="durak simdi">
         <div class="no">1</div>
         <h3>Ön anket</h3>
-        <p class="zaman">Şimdi açık</p>
+        <p class="zaman">12 Ocak 2027’ye kadar açık</p>
         <p>Yaklaşık 10–12 dakika. Yanıtlar anonim. Çalıştayda hangi konuların konuşulacağını bu anket belirleyecek.</p>
         <a class="dugme dolu" data-link="anket" href="#">Ankete katılın</a>
       </li>
@@ -330,7 +325,7 @@
   <div class="kap akis-grid">
     <div>
       <h2 id="program-baslik">Çalıştay günü</h2>
-      <p class="giris" style="margin-bottom:28px">Saatli program, konuşmacılar kesinleştiğinde burada yayımlanacak.</p>
+      <p class="giris" style="margin-bottom:28px">Kayıt 09.00’da başlıyor, çalıştay 16.45’te aile fotoğrafıyla tamamlanıyor.</p>
       <div class="bilgi-kunye">
         <dl>
           <dt>Tarih</dt><dd>19 Ocak 2027, Salı</dd>
@@ -342,25 +337,18 @@
       </div>
     </div>
     <ol class="akis">
-      <li><div><strong>Karşılama ve kayıt</strong><span>Katılımcılar masa numaralarını alır.</span></div></li>
-      <li><div><strong>Açılış</strong><span>Düzenleyen ve ortak kurumların kısa konuşmaları.</span></div></li>
-      <li><div><strong>Konuk konuşmalar</strong><span>Turizm ve kent üzerine ilham veren iki konuşma.</span></div></li>
-      <li><div><strong>Anket bulguları</strong><span>Ön anketten çıkan tablo ve masalara düşen sorular.</span></div></li>
-      <li><div><strong>Dünya Kafe masaları: GZFT</strong><span>Masalar güçlü ve zayıf yönleri, fırsat ve tehditleri tartışır; katılımcılar turlar arasında masa değiştirir.</span></div></li>
-      <li><div><strong>Öğle arası</strong></div></li>
-      <li><div><strong>TOWS: bulgulardan stratejiye</strong><span>Masalar, GZFT çıktılarını eşleştirerek öneri stratejiler üretir.</span></div></li>
-      <li><div><strong>Paylaşım ve kapanış</strong><span>Masa sözcüleri sonuçları sunar; rapor takvimi açıklanır.</span></div></li>
+      <li><div class="saat">09.00–09.30</div><div><strong>Kayıt</strong><span>Alfabetik iki masa</span></div></li>
+      <li><div class="saat">09.30–10.00</div><div><strong>Açılış konuşmaları</strong></div></li>
+      <li><div class="saat">10.00–10.30</div><div><strong>Masalara geçiş</strong><span>Süreç takdimi ve anket bulguları</span></div></li>
+      <li><div class="saat">10.30–12.00</div><div><strong>I. Oturum</strong></div></li>
+      <li class="ara"><div class="saat">12.00–12.15</div><div><strong>Kahve arası</strong><span>Masalarda</span></div></li>
+      <li><div class="saat">12.15–12.45</div><div><strong>I. Oturum devamı</strong></div></li>
+      <li class="ara"><div class="saat">12.45–13.45</div><div><strong>Öğle yemeği</strong></div></li>
+      <li><div class="saat">13.45–15.15</div><div><strong>II. Oturum</strong></div></li>
+      <li class="ara"><div class="saat">15.15–15.30</div><div><strong>Kahve arası</strong></div></li>
+      <li><div class="saat">15.30–16.30</div><div><strong>Masa sunumları ve ortak sentez</strong></div></li>
+      <li><div class="saat">16.30–16.45</div><div><strong>Kapanış</strong><span>Sonraki adımlar ve aile fotoğrafı</span></div></li>
     </ol>
-  </div>
-</section>
-
-<section class="konuk" aria-labelledby="konuk-baslik">
-  <div class="kap">
-    <div>
-      <h2 id="konuk-baslik">Konuklarımız yolda</h2>
-      <p>Çalıştayın açılışında, turizm ve kentlerin yeniden doğuşu üzerine söyleyecekleri olan iki tanınmış ismi ağırlayacağız. İsimleri yakında burada açıklayacağız.</p>
-    </div>
-    <div class="silik-levha" aria-hidden="true">Yakında</div>
   </div>
 </section>
 
@@ -373,6 +361,7 @@
         <h3>Ankete katılın</h3>
         <p>Ürgüp’te yaşıyor, çalışıyor ya da Ürgüp’le bağınız varsa görüşünüz bizim için değerli.</p>
         <ul>
+          <li>12 Ocak 2027’ye kadar açık</li>
           <li>10–12 dakika sürer</li>
           <li>Yanıtlarınız anonimdir</li>
           <li>Telefondan rahatça doldurulabilir</li>
